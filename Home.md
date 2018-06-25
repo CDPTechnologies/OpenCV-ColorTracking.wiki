@@ -23,5 +23,22 @@ This project depends on OpenCV:
 
 # Running the project
 
-1. Open both ComputerVision and ComputerVisionLib with CDP Studio
-1. First build the library project ComputerVisionLib
+## ColorTracking component
+
+1. Make sure OpenCV is downloaded and imported as described under **Prerequisites**
+1. Open both ComputerVision and ComputerVisionLib projects with CDP Studio
+1. First build the library project ComputerVisionLib. Then run the ComputerVision system
+
+By default the system includes only the ColorTracking component. If successful, one should see three windows:
+
+* Original Image - displays image from webcam. A red circle marks the tracked color (if found on image).
+* Trackbars - here it is possible to specify the color to track
+* Thresholded Image - highlights matching part of webcam image as a white area. Useful when specifying correct values in Trackbars window.
+
+Next right click on the ComputerVision project and select Connect. Then open the ColorTracking component. There you will see in Signals table `xCoord` and `yCoord` CDP Signals. The mark the location of tracked color. This is the place of the red circle in the Original Image window. The signals could be used to write code that depends on tracking an object of specific color using webcam.
+
+To see the implementation of ColorTracking component, go to Code Mode and open ComputerVisionLib -> Sources -> ColorTracking.cpp.
+
+## Camera component
+
+To test the Camera
