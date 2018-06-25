@@ -37,7 +37,7 @@ By default the system includes only the ColorTracking component. If successful, 
 * Trackbars - here it is possible to specify the color to track in HSV (hue, saturation, value) encoding.
 * Thresholded Image - highlights matching part of webcam image as a white area. Useful when specifying correct values in Trackbars window.
 
-Next right click on the ComputerVision project and select Connect. Then open the ColorTracking component. There you will see in Signals table `xCoord` and `yCoord` CDP Signals. The mark the location of tracked color. This is the place of the red circle in the Original Image window. The signals could be used to write code that depends on tracking an object of specific color using webcam.
+Next right click on the ComputerVision project and select Connect. Then open the ColorTracking component. There you will see in Signals table `xCoord` and `yCoord` CDP Signals. They mark the location of the tracked color. This is the place of the red circle in the Original Image window. The signals could be used to write code that depends on tracking an object of specific color using webcam.
 
 To see the implementation of ColorTracking component, go to Code Mode and open ComputerVisionLib -> Sources -> ColorTracking.cpp.
 
