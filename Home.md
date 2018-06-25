@@ -54,3 +54,5 @@ After that:
 
 Next a ColorFilter window should appear. If the entire image is only white or only black, try adjusting the HSV values. It is possible to connect to the system and change these values during runtime.
 
+To see the implementation of Camera component, go to Code Mode and open ComputerVisionLib -> Sources -> Camera.cpp.
+Similarly ColorFilter is defined in ColorFilter.cpp.
