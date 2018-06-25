@@ -13,8 +13,8 @@ This project is a small demo of using OpenCV computer vision library with CDP St
 
 Inside ComputerVisionLib two components are defined:
 
-* Camera - displays image from webcam. If ColorFilter is added, then filters a specific color
 * ColorTracking - displays image from webcam and tracks coordinates of a specific color
+* Camera - displays image from webcam and uses ColorFilter to filter a specific color
 
 ## Prerequisites
 
