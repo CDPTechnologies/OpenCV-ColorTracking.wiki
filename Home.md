@@ -1,7 +1,5 @@
 ![CDP Studio logo](http://cdpstudio.com/Userfiles/Upload/images/logo.png)
 
-Note: this page is work in progress
-
 This guide presumes some experience with [CDP Studio](http://cdpstudio.com/home-edition). For new users it is recommended to first watch some tutorial videos of CDP Studio, like creating [Raspberry LED Blinker](https://www.youtube.com/watch?v=4SVZ68sQz5UcwudKumlMAdHcxpSubDBXS67&index=6) to get general idea how to use Studio.
 
 # Introduction
